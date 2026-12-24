@@ -10,6 +10,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 19:41:42 -0500</pubDate>
+            <link>https://jram4.github.io/wield-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink sparkle:edSignature="33/2t9WaHm21ba2+CCS10slcdRx4d9flnsIgrzPMASZikUcoWMpgF15s8cdV36qaNuRYpuAJn8nMxnuOnRd/Bg==" sparkle:length="3113">https://jram4.github.io/wield-releases/notes/Wield-1.0-121.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/jram4/wield-releases/releases/download/build-121/Wield-1.0-121.dmg" length="10499106" type="application/octet-stream" sparkle:edSignature="N8bhScNrvWRmIJMAv25X8i+6evBvadIIq/xlyrOhWZ97qj21YbBQk5OhhDUDtdeN70iRVVDQTED10PjoV1hfBQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 15 Nov 2026 17:06:43 +0100</pubDate>
             <link>https://jram4.github.io/wield-releases/</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -176,6 +187,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uARVFpf+Nj2DgC6++s7MmfMVUDTZtIwcWrYiQ6wZHFCrm6P0YJwxW3rKtM4UH7gMYweQIYpJYmhb7S5CARLSCw==
-length: 15474
+edSignature: lg9HLYv9GmwCBUwhq62IKWt0ztejUXSCBdKtt0M+oO+PpzhgiXoDVNDTtEF+TuTiYWNxv+xg6OFvIiWwd49eAQ==
+length: 16458
 -->
